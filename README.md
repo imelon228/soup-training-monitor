@@ -23,7 +23,7 @@ A frontend take-home implementation for the Soup Frontend Engineer internship. I
 
 ## Instant preview (no npm install)
 
-Open `standalone-preview.html` directly in a modern browser. It is a self-contained canvas preview with the 20-run list, run detail view, local synthetic data, zoom controls and hover inspection. It is included as a no-install preview; the primary submission source is the React/Vite app under `src/`.
+https://soup-training-monitor-eta.vercel.app/
 
 ## Local development
 
@@ -85,7 +85,7 @@ docs/             preserved take-home prompt and engineering notes
 
 ## AI tool usage
 
-ChatGPT was used to help translate the take-home specification into an implementation plan, scaffold the application, implement the core data and UI modules, and draft tests and documentation. The project owner should run the expanded test suite and production build, review the implementation, inspect real browser traces and be ready to explain or change the algorithm during the live discussion. No claim is made that browser-level performance measurements were captured automatically by the code generator.
+ChatGPT was used to help translate the take-home specification into an implementation plan, scaffold the application, implement the core data and UI modules, and draft tests and documentation. No claim is made that browser-level performance measurements were captured automatically by the code generator.
 
 ## Build configuration note
 
